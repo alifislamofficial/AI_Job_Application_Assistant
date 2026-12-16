@@ -238,14 +238,13 @@ A public endpoint that calls an LLM and sends email from your Gmail can be abuse
 
 ---
 
-## 7. Repository Layout
+## 📸 Demo & Results
 
-```
-/
-├── job-application-assistant.sanitized.json   # safe-to-share template
-├── README.md
-├── CHANGES.md                                 # fixes vs. the original and why
-└── screenshots/                               # form, canvas, email, PDF (synthetic data only)
-```
+### Step 1: Submit the application
+![Application form](screenshots/Screenshot%202026-12-16%20091038.png)
 
-*Keep your working export (real credential IDs, sheet ID) out of the public repo.*
+### Step 2: Result
+![Workflow result](screenshots/Screenshot%202026-12-16%20091053.png)
+
+### Sample generated PDF
+📄 [Download / view the sample PDF](screenshots/document.pdf)
