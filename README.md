@@ -7,7 +7,7 @@
 
 
 ### Workflow
-![n8n_workflow](screenshots/Screenshot%2026-12-16%092634.png)
+![n8n_workflow](screenshots/Screenshot%202026-12-16%20092634.png)
 ---
 
 ## 1. TL;DR
