@@ -4,6 +4,10 @@
 
 ![n8n](https://img.shields.io/badge/built%20with-n8n-ea4b71) ![LLM](https://img.shields.io/badge/LLM-Google%20Gemini-4285f4) ![Delivery](https://img.shields.io/badge/delivery-PDF%20%2B%20Gmail-d44638) ![API](https://img.shields.io/badge/interface-REST%20webhook-0f3460)
 
+
+
+### Workflow
+![n8n workflow](screenshots/Screenshot 2026-12-16 092634.png)
 ---
 
 ## 1. TL;DR
@@ -240,10 +244,9 @@ A public endpoint that calls an LLM and sends email from your Gmail can be abuse
 
 ## 📸 Demo & Results
 
-### Step 1: Submit the application
+### Step 1: Result
 ![Application form](screenshots/Screenshot%202026-12-16%20091038.png)
 
-### Step 2: Result
 ![Workflow result](screenshots/Screenshot%202026-12-16%20091053.png)
 
 ### Sample generated PDF
